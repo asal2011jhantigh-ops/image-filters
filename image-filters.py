@@ -3,8 +3,7 @@ from matplotlib.ticker import MultipleLocator
 from PIL import Image
 import numpy as np
 
-
-image = Image.open(r"C:\Users\USER\Downloads\test.jpeg")
+image = Image.open(r"path/to/your/image.jpeg")
 image_array = np.array(image).astype(np.int64)
 
 
